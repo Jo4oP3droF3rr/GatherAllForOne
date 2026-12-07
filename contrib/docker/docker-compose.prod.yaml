@@ -6,29 +6,28 @@ services:
       - --providers.docker
       - --providers.docker.exposedbydefault=false
       # Entry points
+      # No host ports and no ACME here: behind a panel (e.g. Easypanel) that
+      # already runs its own Traefik on 80/443, this internal Traefik only
+      # does path-based routing on the docker network; the panel's own
+      # Traefik terminates TLS and forwards plain HTTP to port 80 below.
       - --entryPoints.web.address=:80
-      - --entrypoints.web.http.redirections.entryPoint.to=websecure
-      - --entrypoints.web.http.redirections.entryPoint.scheme=https
       - --entryPoints.websecure.address=:443
       - --entryPoints.grpc.address=:50051
-      # HTTP challenge
-      - --certificatesresolvers.myresolver.acme.email=${ACME_EMAIL}
-      - --certificatesresolvers.myresolver.acme.storage=/letsencrypt/acme.json
-      - --certificatesresolvers.myresolver.acme.httpchallenge.entrypoint=web
-      # Let's Encrypt's staging server
-      # uncomment during testing to avoid rate limiting
-      #- --certificatesresolvers.dnsresolver.acme.caserver=https://acme-staging-v02.api.letsencrypt.org/directory
-    ports:
-      - "${HTTP_PORT}:80"
-      - "${HTTPS_PORT}:443"
-      - "${GRPC_PORT}:50051"
     volumes:
       - /var/run/docker.sock:/var/run/docker.sock
-      - ${DATA_DIR}/letsencrypt/:/letsencrypt/
     restart: ${RESTART_POLICY}
 
   play:
-    image: thecodingmachine/workadventure-play:${VERSION}
+    build:
+      context: ../..
+      dockerfile: play/Dockerfile
+      secrets:
+        - SENTRY_RELEASE
+        - SENTRY_URL
+        - SENTRY_AUTH_TOKEN
+        - SENTRY_ORG
+        - SENTRY_PROJECT
+        - SENTRY_ENVIRONMENT
     environment:
       - DESKTOP_APP_RECOMMENDED_VERSION
       - DESKTOP_APP_MINIMUM_VERSION
@@ -169,7 +168,9 @@ services:
     restart: ${RESTART_POLICY}
 
   back:
-    image: thecodingmachine/workadventure-back:${VERSION}
+    build:
+      context: ../..
+      dockerfile: back/Dockerfile
     environment:
       - PLAY_URL=https://${DOMAIN}
       - MINIMUM_DISTANCE=${MINIMUM_DISTANCE}
@@ -258,7 +259,9 @@ services:
     restart: ${RESTART_POLICY}
 
   map-storage:
-    image: thecodingmachine/workadventure-map-storage:${VERSION}
+    build:
+      context: ../..
+      dockerfile: map-storage/Dockerfile
     environment:
       API_URL: back:50051
       PROMETHEUS_AUTHORIZATION_TOKEN: "$PROMETHEUS_AUTHORIZATION_TOKEN"
@@ -299,3 +302,17 @@ services:
 volumes:
   redisdata:
   map-storage-data:
+
+secrets:
+  SENTRY_RELEASE:
+    environment: SENTRY_RELEASE
+  SENTRY_URL:
+    environment: SENTRY_URL
+  SENTRY_AUTH_TOKEN:
+    environment: SENTRY_AUTH_TOKEN
+  SENTRY_ORG:
+    environment: SENTRY_ORG
+  SENTRY_PROJECT:
+    environment: SENTRY_PROJECT
+  SENTRY_ENVIRONMENT:
+    environment: SENTRY_ENVIRONMENT
