@@ -27,6 +27,9 @@ import { MapPanShortcut } from "./MapPanShortcut";
 import Pointer = Phaser.Input.Pointer;
 import GameObject = Phaser.GameObjects.GameObject;
 
+// Phaser names the keys in its "keyup-<name>" events differently from KeyboardEvent.code.
+const keyUpNames = { KeyE: "E" } as const;
+
 export class GameSceneUserInputHandler implements UserInputHandlerInterface {
     private gameScene: GameScene;
     private controlKeyisPressed: boolean = false;
@@ -443,5 +446,12 @@ export class GameSceneUserInputHandler implements UserInputHandlerInterface {
     public removeSpaceEventListener(callback: () => void): void {
         this.gameScene.input.keyboard?.removeListener("keyup-SPACE", callback);
         this.gameScene.getActivatablesManager().enableSelectingByDistance();
+    }
+
+    public addKeyUpListener(key: "KeyE", callback: () => void): void {
+        this.gameScene.input.keyboard?.addListener(`keyup-${keyUpNames[key]}`, callback);
+    }
+    public removeKeyUpListener(key: "KeyE", callback: () => void): void {
+        this.gameScene.input.keyboard?.removeListener(`keyup-${keyUpNames[key]}`, callback);
     }
 }

@@ -3677,6 +3677,7 @@ ${escapedMessage}
                         iframeListener.sendActionMessageTriggered(message.uuid);
                     },
                     userInputManager: this.userInputManager,
+                    key: message.key,
                 },
                 message.uuid,
             ),

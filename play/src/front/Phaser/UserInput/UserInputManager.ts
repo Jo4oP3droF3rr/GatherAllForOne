@@ -235,6 +235,12 @@ export class UserInputManager {
     removeSpaceEventListener(callback: () => void) {
         this.userInputHandler.removeSpaceEventListener(callback);
     }
+    addKeyUpListener(key: "KeyE", callback: () => void) {
+        this.userInputHandler.addKeyUpListener(key, callback);
+    }
+    removeKeyUpListener(key: "KeyE", callback: () => void) {
+        this.userInputHandler.removeKeyUpListener(key, callback);
+    }
 
     destroy(): void {
         this.cancelPointerGesture();

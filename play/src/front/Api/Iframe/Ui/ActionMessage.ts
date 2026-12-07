@@ -15,6 +15,7 @@ export class ActionMessage {
     private readonly type: ActionMessageType;
     private readonly message: string;
     private readonly callback: () => void;
+    private readonly key: "Space" | "KeyE";
 
     constructor(
         actionMessageOptions: ActionMessageOptions,
@@ -24,6 +25,7 @@ export class ActionMessage {
         this.message = actionMessageOptions.message;
         this.type = actionMessageOptions.type ?? "message";
         this.callback = actionMessageOptions.callback ?? (() => {});
+        this.key = actionMessageOptions.key ?? "Space";
         this.create().catch((e) => console.error(e));
     }
 
@@ -34,6 +36,7 @@ export class ActionMessage {
                 message: this.message,
                 type: this.type,
                 uuid: this.uuid,
+                key: this.key,
             },
         });
     }
