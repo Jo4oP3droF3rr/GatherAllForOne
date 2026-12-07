@@ -26,4 +26,7 @@ export interface UserInputHandlerInterface {
 
     addSpaceEventListener: (callback: () => void) => void;
     removeSpaceEventListener: (callback: () => void) => void;
+
+    addKeyUpListener: (key: "KeyE", callback: () => void) => void;
+    removeKeyUpListener: (key: "KeyE", callback: () => void) => void;
 }

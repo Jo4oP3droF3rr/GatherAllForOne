@@ -54,6 +54,8 @@ export type MenuOptions = RequireOnlyOne<MenuDescriptor, "callback" | "iframe">;
 export interface ActionMessageOptions {
     message: string;
     type?: "message" | "warning";
+    /** Physical key that triggers the callback. Defaults to "Space". */
+    key?: "Space" | "KeyE";
     callback: () => void;
 }
 

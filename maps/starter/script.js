@@ -27,12 +27,12 @@ function closePopUp() {
 //
 // State lives in map variables (declared as "variable" objects in the map), so
 // every player sees the same doors. dnd<Room> holds the time the switch was
-// turned on (0 = off); it expires after DND_MAX_MS so a room can never stay
-// locked forever when its owner leaves without turning it off.
+// turned on (0 = off); it expires after DND_MAX_MS (5 minutes) so a room can
+// never stay locked after its owner leaves without turning it off.
 // ---------------------------------------------------------------------------
 const BLOCK_TILE = 443; // Special_Zones "collides" tile, drawn under the floor
 const SIGN_TILE = 527; // custom_props #72: barrier with a no-entry sign
-const DND_MAX_MS = 2 * 60 * 60 * 1000;
+const DND_MAX_MS = 5 * 60 * 1000;
 
 const ROOMS = {
     Atelie: { label: "Ateliê de Arte", inside: "jitsiAtelie", door: [[7, 11], [8, 11]] },
@@ -69,9 +69,10 @@ function setupRoom(key, room) {
         const on = isOn(WA.state[dndVar]);
         buttonMessage = WA.ui.displayActionMessage({
             message: on
-                ? "Não perturbe ATIVO na " + room.label + ". Pressione ESPAÇO para liberar a porta."
-                : "Pressione ESPAÇO para ativar o Não perturbe da " + room.label + ".",
+                ? "Não perturbe ATIVO na " + room.label + ". Pressione E para liberar a porta."
+                : "Pressione E para ativar o Não perturbe da " + room.label + ".",
             type: on ? "warning" : "message",
+            key: "KeyE",
             callback: () => {
                 WA.state
                     .saveVariable(dndVar, on ? 0 : Date.now())
@@ -84,7 +85,7 @@ function setupRoom(key, room) {
     applyDoor();
     WA.state.onVariableChange(dndVar).subscribe(applyDoor);
     // The expiry has to be noticed even when nobody touches the switch.
-    setInterval(applyDoor, 60 * 1000);
+    setInterval(applyDoor, 15 * 1000);
 
     WA.room.onEnterLayer("dndButton" + key).subscribe(showButtonMessage);
     WA.room.onLeaveLayer("dndButton" + key).subscribe(() => {

@@ -7,16 +7,25 @@
         message: string;
         onclick: () => void;
         userInputManager: UserInputManager;
+        key?: "Space" | "KeyE";
     }
 
-    let { message, onclick, userInputManager }: Props = $props();
+    let { message, onclick, userInputManager, key = "Space" }: Props = $props();
 
     onMount(() => {
-        userInputManager.addSpaceEventListener(onclick);
+        if (key === "Space") {
+            userInputManager.addSpaceEventListener(onclick);
+        } else {
+            userInputManager.addKeyUpListener(key, onclick);
+        }
     });
 
     onDestroy(() => {
-        userInputManager.removeSpaceEventListener(onclick);
+        if (key === "Space") {
+            userInputManager.removeSpaceEventListener(onclick);
+        } else {
+            userInputManager.removeKeyUpListener(key, onclick);
+        }
     });
 </script>
 

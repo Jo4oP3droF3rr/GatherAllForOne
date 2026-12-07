@@ -39,7 +39,8 @@ export const defaultShortcuts: Record<ShortcutAction, KeyBinding> = {
     openChat: plainKey("KeyC", "C"),
     openUserList: plainKey("KeyU", "U"),
     rotatePlayer: plainKey("KeyR", "R"),
-    toggleMapEditor: plainKey("KeyE", "E"),
+    // E belongs to the "Não perturbe" switch of the starter map: the map editor moves to Shift+E.
+    toggleMapEditor: { code: "KeyE", label: "E", mod: false, alt: false, shift: true },
 };
 
 // null = the user left the action without a shortcut.
