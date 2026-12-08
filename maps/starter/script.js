@@ -35,10 +35,10 @@ const SIGN_TILE = 527; // custom_props #72: barrier with a no-entry sign
 const DND_MAX_MS = 5 * 60 * 1000;
 
 const ROOMS = {
-    Atelie: { label: "Ateliê de Arte", inside: "jitsiAtelie", door: [[7, 11], [8, 11]] },
-    Estudio: { label: "Estúdio Criativo", inside: "jitsiEstudio", door: [[22, 11], [23, 11]] },
-    TI: { label: "Sala de TI", inside: "jitsiTI", door: [[37, 11], [38, 11]] },
-    Executivo: { label: "Sala Executiva", inside: "jitsiExecutivo", door: [[22, 24], [23, 24]] },
+    Atelie: { label: "Ateliê de Arte", inside: "insideAtelie", door: [[7, 11], [8, 11]] },
+    Estudio: { label: "Estúdio Criativo", inside: "insideEstudio", door: [[22, 11], [23, 11]] },
+    TI: { label: "Sala de TI", inside: "insideTI", door: [[37, 11], [38, 11]] },
+    Executivo: { label: "Sala Executiva", inside: "insideExecutivo", door: [[22, 24], [23, 24]] },
 };
 
 function isOn(value) {

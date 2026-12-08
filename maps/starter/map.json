@@ -21127,25 +21127,13 @@
    ],
    "height": 38,
    "id": 12,
-   "name": "jitsiAtelie",
+   "name": "insideAtelie",
    "opacity": 1,
    "type": "tilelayer",
    "visible": true,
    "width": 46,
    "x": 0,
-   "y": 0,
-   "properties": [
-    {
-     "name": "jitsiRoom",
-     "type": "string",
-     "value": "AtelieDeArte"
-    },
-    {
-     "name": "jitsiTrigger",
-     "type": "string",
-     "value": "onaction"
-    }
-   ]
+   "y": 0
   },
   {
    "data": [
@@ -22900,25 +22888,13 @@
    ],
    "height": 38,
    "id": 13,
-   "name": "jitsiEstudio",
+   "name": "insideEstudio",
    "opacity": 1,
    "type": "tilelayer",
    "visible": true,
    "width": 46,
    "x": 0,
-   "y": 0,
-   "properties": [
-    {
-     "name": "jitsiRoom",
-     "type": "string",
-     "value": "EstudioCriativo"
-    },
-    {
-     "name": "jitsiTrigger",
-     "type": "string",
-     "value": "onaction"
-    }
-   ]
+   "y": 0
   },
   {
    "data": [
@@ -24673,25 +24649,13 @@
    ],
    "height": 38,
    "id": 14,
-   "name": "jitsiTI",
+   "name": "insideTI",
    "opacity": 1,
    "type": "tilelayer",
    "visible": true,
    "width": 46,
    "x": 0,
-   "y": 0,
-   "properties": [
-    {
-     "name": "jitsiRoom",
-     "type": "string",
-     "value": "SalaTI"
-    },
-    {
-     "name": "jitsiTrigger",
-     "type": "string",
-     "value": "onaction"
-    }
-   ]
+   "y": 0
   },
   {
    "data": [
@@ -28214,25 +28178,13 @@
    ],
    "height": 38,
    "id": 17,
-   "name": "jitsiExecutivo",
+   "name": "insideExecutivo",
    "opacity": 1,
    "type": "tilelayer",
    "visible": true,
    "width": 46,
    "x": 0,
-   "y": 0,
-   "properties": [
-    {
-     "name": "jitsiRoom",
-     "type": "string",
-     "value": "SalaExecutiva"
-    },
-    {
-     "name": "jitsiTrigger",
-     "type": "string",
-     "value": "onaction"
-    }
-   ]
+   "y": 0
   },
   {
    "data": [
