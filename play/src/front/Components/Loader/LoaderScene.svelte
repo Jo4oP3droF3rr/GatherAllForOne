@@ -3,7 +3,7 @@
     import { loaderProgressStore } from "../../Stores/LoaderStore";
     import { gameManager } from "../../Phaser/Game/GameManager";
     import bgMap from "../images/map-exemple.webp";
-    import defaultLoader from "../images/Workadventure.gif";
+    import defaultLoader from "../images/allforone-logo.png";
 
     const logo = gameManager.currentStartedRoom.loadingLogo ?? defaultLoader;
     const sceneBg = gameManager.currentStartedRoom.backgroundSceneImage ?? bgMap;

@@ -13,16 +13,16 @@ import { ADMIN_API_URL } from "../enums/EnvironmentVariable";
 import { adminService } from "./AdminService";
 
 export const MetaTagsDefaultValue: RequiredMetaTagsData = {
-    title: "WorkAdventure",
+    title: "All For One's Meetings",
     description:
-        "Organize your online event in WorkAdventure to recreate spontaneous social interactions. Connect, collaborate and have fun with your teammates and attendees.",
-    author: "WorkAdventure team",
-    provider: "WorkAdventure",
+        "All For One's Meetings: virtual office to meet, collaborate and have fun with your teammates.",
+    author: "All For One",
+    provider: "All For One",
     favIcons: [
         {
             rel: "icon",
             sizes: "512x512",
-            src: "/static/images/favicons/favicon-512x512.svg",
+            src: "/static/images/favicons/favicon-512x512.png",
         },
     ],
     manifestIcons: [
@@ -32,10 +32,10 @@ export const MetaTagsDefaultValue: RequiredMetaTagsData = {
             type: "image/png",
         },
     ],
-    appName: "WorkAdventure",
-    shortAppName: "WA",
+    appName: "All For One's Meetings",
+    shortAppName: "AF1",
     themeColor: "#1B2A41",
-    cardImage: "https://workadventu.re/images/general/logo-og.png",
+    cardImage: "/static/images/favicons/icon-512x512.png",
 };
 
 export class MetaTagsBuilder {

@@ -1,6 +1,6 @@
 {
-    "short_name": "WA",
-    "name": "WorkAdventure",
+    "short_name": "AF1",
+    "name": "All For One's Meetings",
     "icons": [
         {
             "src": "/static/images/favicons/apple-icon-57x57.png",
@@ -126,8 +126,8 @@
     "theme_color": "#000000",
     "shortcuts": [
       {
-        "name": "WorkAdventures",
-        "short_name": "WA",
+        "name": "All For One's Meetings",
+        "short_name": "AF1",
         "description": "WorkAdventure application, your virtual office",
         "url": "/",
         "icons": [{ "src": "/static/images/favicons/android-icon-192x192.png", "sizes": "192x192", "type": "image/png" }]

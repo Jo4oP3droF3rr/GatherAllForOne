@@ -109,7 +109,7 @@ export function openDesktopChildWindow<Props extends Record<string, any>>(
     child.document.open();
     child.document.write("<!DOCTYPE html><html><head></head><body></body></html>");
     child.document.close();
-    child.document.title = "WorkAdventure";
+    child.document.title = "All For One's Meetings";
     for (const attribute of ["lang", "dir", "class"]) {
         const value = document.documentElement.getAttribute(attribute);
         if (value !== null) child.document.documentElement.setAttribute(attribute, value);
