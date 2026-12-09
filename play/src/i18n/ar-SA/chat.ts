@@ -707,7 +707,7 @@ const chat: DeepPartial<Translation["chat"]> = {
         error: "حدث خطأ أثناء عملية التحقق…",
         emojiListLabel: "الرموز التعبيرية للمقارنة",
         compareTitle: "قارن الرموز التعبيرية",
-        waitForOtherDeviceHint: "افتح WorkAdventure حيث سجّلت الدخول بالفعل. الطلب بانتظارك هناك.",
+        waitForOtherDeviceHint: "افتح All For One's Meetings حيث سجّلت الدخول بالفعل. الطلب بانتظارك هناك.",
         youConfirmed: "لقد أكدت أن الرموز التعبيرية متطابقة.",
         verifiedTitle: "تم التحقق من الجهاز",
         verifiedHeading: "اكتمل التحقق",

@@ -712,7 +712,8 @@ const chat: DeepPartial<Translation["chat"]> = {
         error: "Rien n’a été approuvé. Réessayez, et si vous n’êtes pas à l’origine de cette demande, changez votre mot de passe.",
         emojiListLabel: "Émojis à comparer",
         compareTitle: "Comparez les émojis",
-        waitForOtherDeviceHint: "Ouvrez WorkAdventure là où vous êtes déjà connecté. La demande vous y attend.",
+        waitForOtherDeviceHint:
+            "Ouvrez All For One's Meetings là où vous êtes déjà connecté. La demande vous y attend.",
         youConfirmed: "Vous avez confirmé que les émojis correspondent.",
         verifiedTitle: "Appareil vérifié",
         verifiedHeading: "Vérification terminée",

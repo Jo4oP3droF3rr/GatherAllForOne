@@ -36,32 +36,32 @@ const warning: DeepPartial<Translation["warning"]> = {
     },
     browserNotSupported: {
         title: "😢 Wobglědowak se njepódpěra",
-        message: "Waš wobglědowak ({browserName}) se wěcej njepódpěra wót WorkAdventure.",
+        message: "Waš wobglědowak ({browserName}) se wěcej njepódpěra wót All For One's Meetings.",
         description:
-            "Waš wobglědowak jo pśestaršy, aby WorkAdventure wuwjadł. Pšosym aktualizěrujśo jogo na nejnowšu wersiju, aby pókšacowali.",
+            "Waš wobglědowak jo pśestaršy, aby All For One's Meetings wuwjadł. Pšosym aktualizěrujśo jogo na nejnowšu wersiju, aby pókšacowali.",
         whatToDo: "Co móžośo cyniś?",
         option1: "{browserName} na nejnowšu wersiju aktualizěrowaś",
-        option2: "WorkAdventure wopušćiś a drugi wobglědowak wužywaś",
+        option2: "All For One's Meetings wopušćiś a drugi wobglědowak wužywaś",
         updateBrowser: "Wobglědowak aktualizěrowaś",
         leave: "Wopušćiś",
     },
     pwaInstall: {
-        title: "WorkAdventure instalěrowaś",
+        title: "All For One's Meetings instalěrowaś",
         description:
             "Instalěrujśo app za lěpše dožywjenje: malsny pśistup, start pśi zachopjenju a dožywjenje ako w app.",
-        descriptionIos: "Pśidajśo WorkAdventure k startowemu wobrazoju za lěpše dožywjenje a malsny pśistup.",
+        descriptionIos: "Pśidajśo All For One's Meetings k startowemu wobrazoju za lěpše dožywjenje a malsny pśistup.",
         feature1Title: "Malsny pśistup",
-        feature1Description: "Startujśo WorkAdventure ze startowego menija, Docka abo z desktopa.",
+        feature1Description: "Startujśo All For One's Meetings ze startowego menija, Docka abo z desktopa.",
         feature2Title: "Swójske wokno app",
         feature2Description:
-            "Źaržćo WorkAdventure wótkźělone wót rejtarikow wobglědowaka a namakajśo jo malsnje w swójej nadawkowej rědce.",
+            "Źaržćo All For One's Meetings wótkźělone wót rejtarikow wobglědowaka a namakajśo jo malsnje w swójej nadawkowej rědce.",
         feature3Title: "Ze swójim kompjutarom startowaś",
-        feature3Description: "Startujśo WorkAdventure, gaž se waš rěd zachopijo.",
+        feature3Description: "Startujśo All For One's Meetings, gaž se waš rěd zachopijo.",
         iosStepsTitle: "Kak instalěrowaś",
         iosStep1: "Pótusniśo tłocašk „Źěliś“ (kwadrat z šypku) dołojce w Safari.",
         iosStep2: "Skulěrujśo dołojce a pótusniśo „K startowemu wobrazoju pśidaś“.",
         iosStep3: "Pótusniśo „Pśidaś“, aby wobkšuśił.",
-        install: "WorkAdventure-app instalěrowaś",
+        install: "All For One's Meetings-app instalěrowaś",
         installing: "Instalěrujo se…",
         skip: "W wobglědowaku pókšacowaś",
         continue: "W wobglědowaku pókšacowaś",
@@ -69,7 +69,7 @@ const warning: DeepPartial<Translation["warning"]> = {
     },
     otherMeetingMuted:
         "Sćo něnto how na zmakanju. Waš mikrofon, kamera a źělenje wobrazowki su se w {world} wótšaltowali.",
-    desktopAppOutdated: "Nowa wersija aplikacije WorkAdventure jo k dispoziciji: {url}",
+    desktopAppOutdated: "Nowa wersija aplikacije All For One's Meetings jo k dispoziciji: {url}",
 };
 
 export default warning;

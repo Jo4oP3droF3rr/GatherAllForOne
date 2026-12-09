@@ -709,7 +709,8 @@ const chat: DeepPartial<Translation["chat"]> = {
         error: "Zmylka při přeglědowanju...",
         emojiListLabel: "Emojije za přirunanje",
         compareTitle: "Přirunajće emojije",
-        waitForOtherDeviceHint: "Wočińće WorkAdventure tam, hdźež sće hižo přizjewjeny. Tam na was naprašowanje čaka.",
+        waitForOtherDeviceHint:
+            "Wočińće All For One's Meetings tam, hdźež sće hižo přizjewjeny. Tam na was naprašowanje čaka.",
         youConfirmed: "Sće wobkrućił, zo emojije su jenake.",
         verifiedTitle: "Grat je přepruwowany",
         verifiedHeading: "Přepruwowanje je dokónčene",

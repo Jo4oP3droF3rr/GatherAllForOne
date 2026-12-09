@@ -57,9 +57,9 @@ const menu: DeepPartial<Translation["menu"]> = {
             echoCancellation: "Annulation de l'écho",
             enableAdvancedNoiseReduction: "Activer la réduction avancée du bruit",
             noiseSuppressionMode: "Mode de réduction du bruit :",
-            workAdventureNoiseSuppression: "Réduction du bruit WorkAdventure",
+            workAdventureNoiseSuppression: "Réduction du bruit All For One's Meetings",
             workAdventureNoiseSuppressionDescription:
-                "Traite votre microphone avec la réduction du bruit de WorkAdventure.",
+                "Traite votre microphone avec la réduction du bruit de All For One's Meetings.",
             recommended: "Recommandé",
             browserNoiseSuppression: "Réduction du bruit du navigateur",
             browserNoiseSuppressionDescription: "Utilise la réduction du bruit intégrée à votre navigateur.",
@@ -76,7 +76,7 @@ const menu: DeepPartial<Translation["menu"]> = {
         privacySettings: {
             title: "Mode absent",
             explanation:
-                'Quand vous passez à une autre fenêtre ou à un autre onglet, WorkAdventure passe en "mode absent", sauf pendant une conversation ou une diffusion.',
+                'Quand vous passez à une autre fenêtre ou à un autre onglet, All For One\'s Meetings passe en "mode absent", sauf pendant une conversation ou une diffusion.',
             cameraToggle: 'Garder la caméra activée en "mode absent"',
             microphoneToggle: 'Garder le microphone activé en "mode absent"',
         },
@@ -114,7 +114,7 @@ const menu: DeepPartial<Translation["menu"]> = {
         gettingStarted: {
             title: "Pour commencer",
             description:
-                "WorkAdventure vous permet de créer un espace en ligne pour communiquer spontanément avec d'autres personnes. Et tout commence par la création de votre propre espace. Choisissez parmi une large sélection de cartes préfabriquées par notre équipe.",
+                "All For One's Meetings vous permet de créer un espace en ligne pour communiquer spontanément avec d'autres personnes. Et tout commence par la création de votre propre espace. Choisissez parmi une large sélection de cartes préfabriquées par notre équipe.",
         },
         createMap: {
             title: "Créer votre carte",
