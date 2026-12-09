@@ -710,7 +710,8 @@ const chat: DeepPartial<Translation["chat"]> = {
         error: "Zmólka pśi pśeglědanju...",
         emojiListLabel: "Emojije za pśirownanje",
         compareTitle: "Pśirownajśo emojije",
-        waitForOtherDeviceHint: "Wócyńśo WorkAdventure tam, źož sćo južo pśizjawjony. Tam na was póžedanje caka.",
+        waitForOtherDeviceHint:
+            "Wócyńśo All For One's Meetings tam, źož sćo južo pśizjawjony. Tam na was póžedanje caka.",
         youConfirmed: "Sćo wobkšuśił, až emojije su jadnake.",
         verifiedTitle: "Rěd jo pśespytany",
         verifiedHeading: "Pśespytowanje jo dokóńcone",

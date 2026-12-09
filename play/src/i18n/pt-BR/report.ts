@@ -76,7 +76,7 @@ const report: DeepPartial<Translation["report"]> = {
     },
     banned: {
         title: "BANIDO",
-        subtitle: "Você foi banido do WorkAdventure",
+        subtitle: "Você foi banido do All For One's Meetings",
         details: "Para mais informações, entre em contato conosco em: hello@workadventu.re",
     },
     reasonGiven: "Motivo: {reason}",

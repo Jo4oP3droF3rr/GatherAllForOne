@@ -710,7 +710,8 @@ const chat: DeepPartial<Translation["chat"]> = {
         error: "Erro durante o processo de validação…",
         emojiListLabel: "Emojis para comparar",
         compareTitle: "Compare os emojis",
-        waitForOtherDeviceHint: "Abra o WorkAdventure onde você já está conectado. A solicitação está esperando lá.",
+        waitForOtherDeviceHint:
+            "Abra o All For One's Meetings onde você já está conectado. A solicitação está esperando lá.",
         youConfirmed: "Você confirmou que os emojis correspondem.",
         verifiedTitle: "Dispositivo verificado",
         verifiedHeading: "Verificação concluída",

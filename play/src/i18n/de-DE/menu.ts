@@ -58,9 +58,9 @@ const menu: DeepPartial<Translation["menu"]> = {
             echoCancellation: "Echounterdrückung",
             enableAdvancedNoiseReduction: "Erweiterte Geräuschreduzierung aktivieren",
             noiseSuppressionMode: "Modus der Geräuschunterdrückung:",
-            workAdventureNoiseSuppression: "WorkAdventure-Geräuschunterdrückung",
+            workAdventureNoiseSuppression: "All For One's Meetings-Geräuschunterdrückung",
             workAdventureNoiseSuppressionDescription:
-                "Verarbeite dein Mikrofon mit der Geräuschunterdrückung von WorkAdventure.",
+                "Verarbeite dein Mikrofon mit der Geräuschunterdrückung von All For One's Meetings.",
             recommended: "Empfohlen",
             browserNoiseSuppression: "Browser-Geräuschunterdrückung",
             browserNoiseSuppressionDescription: "Nutze die integrierte Geräuschunterdrückung deines Browsers.",
@@ -77,7 +77,7 @@ const menu: DeepPartial<Translation["menu"]> = {
         privacySettings: {
             title: "Abwesenheitsmodus",
             explanation:
-                "Wenn Sie zu einem anderen Fenster oder Tab wechseln, schaltet WorkAdventure in den „Abwesenheitsmodus“, außer während eines Gesprächs oder einer Übertragung.",
+                "Wenn Sie zu einem anderen Fenster oder Tab wechseln, schaltet All For One's Meetings in den „Abwesenheitsmodus“, außer während eines Gesprächs oder einer Übertragung.",
             cameraToggle: "Kamera im „Abwesenheitsmodus“ aktiviert lassen.",
             microphoneToggle: "Mikrofon im „Abwesenheitsmodus“ aktiviert lassen.",
         },
@@ -114,7 +114,7 @@ const menu: DeepPartial<Translation["menu"]> = {
         gettingStarted: {
             title: "Erste Schritte",
             description:
-                "Mit WorkAdventure kannst du eine Onlinewelt erschaffen, in der du dich spontan mit anderen treffen und unterhalten kannst. Erstelle als erstes deine eigene Karte. Es steht dir eine große Auswahl an vorgefertigten Karten von unserem Team zur Verfügung.",
+                "Mit All For One's Meetings kannst du eine Onlinewelt erschaffen, in der du dich spontan mit anderen treffen und unterhalten kannst. Erstelle als erstes deine eigene Karte. Es steht dir eine große Auswahl an vorgefertigten Karten von unserem Team zur Verfügung.",
         },
         createMap: {
             title: "Eigene Karte erstellen",

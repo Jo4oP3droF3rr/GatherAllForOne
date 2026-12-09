@@ -34,7 +34,7 @@ const externalModule: DeepPartial<Translation["externalModule"]> = {
     discord: {
         integration: "INTEGRAZIONE",
         explainText:
-            "Collegando il tuo account Discord qui, potrai ricevere i tuoi messaggi direttamente nella chat di Workadventure. Dopo aver sincronizzato un server, creeremo le stanze che contiene, dovrai solo unirti ad esse nella chat di Workadventure.",
+            "Collegando il tuo account Discord qui, potrai ricevere i tuoi messaggi direttamente nella chat di All For One's Meetings. Dopo aver sincronizzato un server, creeremo le stanze che contiene, dovrai solo unirti ad esse nella chat di All For One's Meetings.",
         login: "Connetti a Discord",
         fetchingServer: "Recupero dei tuoi server Discord... 👀",
         qrCodeTitle: "Scansiona il codice QR con la tua app Discord per accedere.",
@@ -54,13 +54,13 @@ const externalModule: DeepPartial<Translation["externalModule"]> = {
         tokenPlaceholder: "Il tuo token Discord",
         loginWithQrCode: "Accedi con codice QR",
         guilds: "Server Discord",
-        guildExplain: "Seleziona i canali che desideri aggiungere all'interfaccia chat di Workadventure.\n",
+        guildExplain: "Seleziona i canali che desideri aggiungere all'interfaccia chat di All For One's Meetings.\n",
     },
     outlook: {
         signIn: "Accedi con Outlook",
         popupScopeToSync: "Connetti il mio account Outlook",
         popupScopeToSyncExplainText:
-            "Dobbiamo connetterci al tuo account Outlook per sincronizzare il tuo calendario e/o le tue attività. Questo ti permetterà di visualizzare le tue riunioni e attività in WorkAdventure e parteciparvi direttamente dalla mappa.",
+            "Dobbiamo connetterci al tuo account Outlook per sincronizzare il tuo calendario e/o le tue attività. Questo ti permetterà di visualizzare le tue riunioni e attività in All For One's Meetings e parteciparvi direttamente dalla mappa.",
         popupScopeToSyncCalendar: "Sincronizza il mio calendario",
         popupScopeToSyncTask: "Sincronizza le mie attività",
         popupCancel: "Annulla",
@@ -81,7 +81,7 @@ const externalModule: DeepPartial<Translation["externalModule"]> = {
         signIn: "Accedi con Google",
         popupScopeToSync: "Connetti il mio account Google",
         popupScopeToSyncExplainText:
-            "Dobbiamo connetterci al tuo account Google per sincronizzare il tuo calendario e/o le tue attività. Questo ti permetterà di visualizzare le tue riunioni e attività in WorkAdventure e parteciparvi direttamente dalla mappa.",
+            "Dobbiamo connetterci al tuo account Google per sincronizzare il tuo calendario e/o le tue attività. Questo ti permetterà di visualizzare le tue riunioni e attività in All For One's Meetings e parteciparvi direttamente dalla mappa.",
         popupScopeToSyncCalendar: "Sincronizza il mio calendario",
         popupScopeToSyncTask: "Sincronizza le mie attività",
         popupCancel: "Annulla",
@@ -109,7 +109,7 @@ const externalModule: DeepPartial<Translation["externalModule"]> = {
     calendar: {
         title: "Le tue riunioni oggi",
         joinMeeting: "Clicca qui per partecipare alla riunione",
-        joinMeetingInWorkAdventure: "Clicca qui per partecipare alla riunione in WorkAdventure",
+        joinMeetingInWorkAdventure: "Clicca qui per partecipare alla riunione in All For One's Meetings",
         allDay: "Tutto il giorno",
         nextMeeting: "Prossima riunione",
         inProgress: "In corso",

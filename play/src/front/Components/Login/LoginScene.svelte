@@ -5,7 +5,7 @@
     import { CODE_LOGIN_ENABLED, MAX_USERNAME_LENGTH } from "../../Enum/EnvironmentVariable";
     import { connectionManager } from "../../Connection/ConnectionManager";
     import { InvalidLoginCodeError, TooManyLoginAttemptsError } from "../../Exception/CodeLoginError";
-    import logoImg from "../images/logo.svg";
+    import logoImg from "../images/allforone-logo.png";
     import poweredByWorkAdventureImg from "../images/Powered_By_WorkAdventure_Big.png";
     import bgMap from "../images/map-exemple.webp";
     import { gameManager } from "../../Phaser/Game/GameManager";
@@ -132,7 +132,7 @@
         class="main-logo inline mt-8 {gameManager.currentStartedRoom.loginSceneLogo
             ? 'max-h-[200px] object-cover'
             : ''}"
-        style="width: 333px;"
+        style="max-width: 333px; max-height: 200px;"
     />
 </section>
 

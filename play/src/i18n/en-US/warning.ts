@@ -35,31 +35,32 @@ const warning: BaseTranslation = {
     },
     browserNotSupported: {
         title: "😢 Browser Not Supported",
-        message: "Your browser ({browserName}) is no longer supported by WorkAdventure.",
-        description: "Your browser is too old to run WorkAdventure. Please update to the latest version to continue.",
+        message: "Your browser ({browserName}) is no longer supported by All For One's Meetings.",
+        description:
+            "Your browser is too old to run All For One's Meetings. Please update to the latest version to continue.",
         whatToDo: "What can you do?",
         option1: "Update {browserName} to the latest version",
-        option2: "Leave WorkAdventure and use a different browser",
+        option2: "Leave All For One's Meetings and use a different browser",
         updateBrowser: "Update Browser",
         leave: "Leave",
     },
     pwaInstall: {
-        title: "Install WorkAdventure",
+        title: "Install All For One's Meetings",
         description:
             "Install the app for a better experience: quick access, load on startup and an app-like experience.",
-        descriptionIos: "Add WorkAdventure to your Home Screen for a better experience and quick access.",
+        descriptionIos: "Add All For One's Meetings to your Home Screen for a better experience and quick access.",
         feature1Title: "Quick access",
-        feature1Description: "Launch WorkAdventure from your Start menu, Dock, or desktop.",
+        feature1Description: "Launch All For One's Meetings from your Start menu, Dock, or desktop.",
         feature2Title: "Dedicated app window",
         feature2Description:
-            "Keep WorkAdventure separate from your browser tabs and find WorkAdventure at a glance in your taskbar.",
+            "Keep All For One's Meetings separate from your browser tabs and find All For One's Meetings at a glance in your taskbar.",
         feature3Title: "Start with your computer",
-        feature3Description: "Launch WorkAdventure when your device starts.",
+        feature3Description: "Launch All For One's Meetings when your device starts.",
         iosStepsTitle: "How to install",
         iosStep1: "Tap the Share button (square with arrow) at the bottom of Safari.",
         iosStep2: 'Scroll down and tap "Add to Home Screen".',
         iosStep3: 'Tap "Add" to confirm.',
-        install: "Install WorkAdventure App",
+        install: "Install All For One's Meetings App",
         installing: "Installing…",
         skip: "Continuing in browser",
         continue: "Continue in browser",
@@ -67,7 +68,7 @@ const warning: BaseTranslation = {
     },
     otherMeetingMuted:
         "You're now in a meeting here. Your microphone, camera and screen sharing were turned off in {world}.",
-    desktopAppOutdated: "A new version of the WorkAdventure app is available: {url}",
+    desktopAppOutdated: "A new version of the All For One's Meetings app is available: {url}",
 };
 
 export default warning;

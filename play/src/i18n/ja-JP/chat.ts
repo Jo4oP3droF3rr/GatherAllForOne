@@ -711,7 +711,7 @@ const chat: DeepPartial<Translation["chat"]> = {
         emojiListLabel: "比較する絵文字",
         compareTitle: "絵文字を比較してください",
         waitForOtherDeviceHint:
-            "すでにサインインしている端末で WorkAdventure を開いてください。リクエストが届いています。",
+            "すでにサインインしている端末で All For One's Meetings を開いてください。リクエストが届いています。",
         youConfirmed: "絵文字が一致することを確認しました。",
         verifiedTitle: "デバイスを検証しました",
         verifiedHeading: "検証が完了しました",

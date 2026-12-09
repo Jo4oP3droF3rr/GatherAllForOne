@@ -34,7 +34,7 @@ const externalModule: DeepPartial<Translation["externalModule"]> = {
     discord: {
         integration: "INTEGRACIJA",
         explainText:
-            "Gaž zwězujośo swójo Discord-konto how, buźośo mócy swóje powěsći direktnje w Workadventure-chatje dostaś. Pó synchronizěrowanju serwera napóraju mej rumniny, kótarež wopśimujo, musyśo jenjez k nim w Workadventure-chatje pśiźoś.",
+            "Gaž zwězujośo swójo Discord-konto how, buźośo mócy swóje powěsći direktnje w All For One's Meetings-chatje dostaś. Pó synchronizěrowanju serwera napóraju mej rumniny, kótarež wopśimujo, musyśo jenjez k nim w All For One's Meetings-chatje pśiźoś.",
         login: "Z Discord zwězaś",
         fetchingServer: "Waše Discord-serwery se wótwołuju... 👀",
         qrCodeTitle: "Skennujśo QR-kod ze swójeju Discord-nałožku, aby se pśizjawił.",
@@ -54,13 +54,13 @@ const externalModule: DeepPartial<Translation["externalModule"]> = {
         tokenPlaceholder: "Waš Discord-token",
         loginWithQrCode: "Z QR-kodom se pśizjawiś",
         guilds: "Discord-serwery",
-        guildExplain: "Wubjeŕśo kanale, kótarež cośo k Workadventure-chat-interfejsoju pśidaś.\n",
+        guildExplain: "Wubjeŕśo kanale, kótarež cośo k All For One's Meetings-chat-interfejsoju pśidaś.\n",
     },
     outlook: {
         signIn: "Z Outlook se pśizjawiś",
         popupScopeToSync: "Mójo Outlook-konto zwězaś",
         popupScopeToSyncExplainText:
-            "Musymy se z wašym Outlook-kontom zwězaś, aby waš kalendaŕ a/abo nadawki synchronizěrował. To wam zmóžnijo, waše ześělenja a nadawki w WorkAdventure wiźeś a direktnje z kórtow k nim pśiźoś.",
+            "Musymy se z wašym Outlook-kontom zwězaś, aby waš kalendaŕ a/abo nadawki synchronizěrował. To wam zmóžnijo, waše ześělenja a nadawki w All For One's Meetings wiźeś a direktnje z kórtow k nim pśiźoś.",
         popupScopeToSyncCalendar: "Mój kalendaŕ synchronizěrowaś",
         popupScopeToSyncTask: "Móje nadawki synchronizěrowaś",
         popupCancel: "Pśetergnuś",
@@ -81,7 +81,7 @@ const externalModule: DeepPartial<Translation["externalModule"]> = {
         signIn: "Z Google se pśizjawiś",
         popupScopeToSync: "Mójo Google-konto zwězaś",
         popupScopeToSyncExplainText:
-            "Musymy se z wašym Google-kontom zwězaś, aby waš kalendaŕ a/abo nadawki synchronizěrował. To wam zmóžnijo, waše ześělenja a nadawki w WorkAdventure wiźeś a direktnje z kórtow k nim pśiźoś.",
+            "Musymy se z wašym Google-kontom zwězaś, aby waš kalendaŕ a/abo nadawki synchronizěrował. To wam zmóžnijo, waše ześělenja a nadawki w All For One's Meetings wiźeś a direktnje z kórtow k nim pśiźoś.",
         popupScopeToSyncCalendar: "Mój kalendaŕ synchronizěrowaś",
         popupScopeToSyncTask: "Móje nadawki synchronizěrowaś",
         popupCancel: "Pśetergnuś",
@@ -108,7 +108,7 @@ const externalModule: DeepPartial<Translation["externalModule"]> = {
     calendar: {
         title: "Waše ześělenje źěńs",
         joinMeeting: "Klikniśo how, aby na ześělenju pśiźoś",
-        joinMeetingInWorkAdventure: "Klikniśo how, aby na ześělenju we WorkAdventure pśiźoś",
+        joinMeetingInWorkAdventure: "Klikniśo how, aby na ześělenju we All For One's Meetings pśiźoś",
         allDay: "Ceły źeń",
         nextMeeting: "Pśiduce ześělenje",
         inProgress: "Běžy",

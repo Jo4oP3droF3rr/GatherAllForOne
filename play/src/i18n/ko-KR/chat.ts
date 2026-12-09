@@ -709,7 +709,8 @@ const chat: DeepPartial<Translation["chat"]> = {
         error: "검증 과정에서 오류가 발생했습니다...",
         emojiListLabel: "비교할 이모지",
         compareTitle: "이모지를 비교하세요",
-        waitForOtherDeviceHint: "이미 로그인한 기기에서 WorkAdventure를 여세요. 요청이 그곳에서 기다리고 있습니다.",
+        waitForOtherDeviceHint:
+            "이미 로그인한 기기에서 All For One's Meetings를 여세요. 요청이 그곳에서 기다리고 있습니다.",
         youConfirmed: "이모지가 일치한다고 확인했습니다.",
         verifiedTitle: "기기 인증됨",
         verifiedHeading: "인증 완료",

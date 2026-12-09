@@ -706,7 +706,7 @@ const chat: DeepPartial<Translation["chat"]> = {
         error: "验证过程中出错...",
         emojiListLabel: "要比对的表情",
         compareTitle: "比对表情",
-        waitForOtherDeviceHint: "在你已登录的设备上打开 WorkAdventure，请求正在那里等待。",
+        waitForOtherDeviceHint: "在你已登录的设备上打开 All For One's Meetings，请求正在那里等待。",
         youConfirmed: "你已确认表情一致。",
         verifiedTitle: "设备已验证",
         verifiedHeading: "验证完成",

@@ -549,11 +549,11 @@ export class AuthenticateController extends BaseHttpController {
 <html lang="en">
 <head>
     <meta charset="utf-8" />
-    <title>WorkAdventure sign-in</title>
+    <title>All For One's Meetings sign-in</title>
 </head>
 <body>
     <h1>Sign-in failed</h1>
-    <p>The sign-in session has expired or could not be found. Start signing in again from WorkAdventure.</p>
+    <p>The sign-in session has expired or could not be found. Start signing in again from All For One's Meetings.</p>
 </body>
 </html>`;
     }

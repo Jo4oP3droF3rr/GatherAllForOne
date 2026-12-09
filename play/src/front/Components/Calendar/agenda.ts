@@ -146,7 +146,7 @@ export function formatTimeAgo(date: Date, now: Date): string {
 export function meetingPlace(event: CalendarEventInterface): string | undefined {
     const meeting = event.resource?.onlineMeeting;
     if (!meeting?.joinUrl) return undefined;
-    if (meeting.isWorkAdventure) return "WorkAdventure";
+    if (meeting.isWorkAdventure) return "All For One's Meetings";
     let host: string;
     try {
         host = new URL(meeting.joinUrl).hostname;

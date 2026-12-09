@@ -38,32 +38,33 @@ const warning: DeepPartial<Translation["warning"]> = {
     },
     browserNotSupported: {
         title: "😢 Navegador no compatible",
-        message: "El vostre navegador ({browserName}) ja no és compatible amb WorkAdventure.",
+        message: "El vostre navegador ({browserName}) ja no és compatible amb All For One's Meetings.",
         description:
-            "El vostre navegador és massa antic per executar WorkAdventure. Si us plau, actualitzeu-lo a la darrera versió per continuar.",
+            "El vostre navegador és massa antic per executar All For One's Meetings. Si us plau, actualitzeu-lo a la darrera versió per continuar.",
         whatToDo: "Què podeu fer?",
         option1: "Actualitzar {browserName} a la darrera versió",
-        option2: "Sortir de WorkAdventure i utilitzar un navegador diferent",
+        option2: "Sortir de All For One's Meetings i utilitzar un navegador diferent",
         updateBrowser: "Actualitzar navegador",
         leave: "Sortir",
     },
     pwaInstall: {
-        title: "Instal·lar WorkAdventure",
+        title: "Instal·lar All For One's Meetings",
         description:
             "Instal·la l'app per a una millor experiència: accés ràpid, càrrega a l'inici i una experiència d'aplicació.",
-        descriptionIos: "Afegeix WorkAdventure a la pantalla d'inici per a una millor experiència i un accés ràpid.",
+        descriptionIos:
+            "Afegeix All For One's Meetings a la pantalla d'inici per a una millor experiència i un accés ràpid.",
         feature1Title: "Accés ràpid",
-        feature1Description: "Obre WorkAdventure des del menú d'inici, el Dock o l'escriptori.",
+        feature1Description: "Obre All For One's Meetings des del menú d'inici, el Dock o l'escriptori.",
         feature2Title: "Finestra d'app dedicada",
         feature2Description:
-            "Mantén WorkAdventure separat de les pestanyes del navegador i troba'l d'un cop d'ull a la barra de tasques.",
+            "Mantén All For One's Meetings separat de les pestanyes del navegador i troba'l d'un cop d'ull a la barra de tasques.",
         feature3Title: "Inicia amb l'ordinador",
-        feature3Description: "Obre WorkAdventure quan el dispositiu s'iniciï.",
+        feature3Description: "Obre All For One's Meetings quan el dispositiu s'iniciï.",
         iosStepsTitle: "Com instal·lar",
         iosStep1: "Toqueu el botó Compartir (quadrat amb fletxa) a la part inferior de Safari.",
         iosStep2: "Desplaceu-vos cap avall i toqueu «Afegir a la pantalla d'inici».",
         iosStep3: "Toqueu «Afegir» per confirmar.",
-        install: "Instal·lar l'app WorkAdventure",
+        install: "Instal·lar l'app All For One's Meetings",
         installing: "Instal·lant…",
         skip: "Continuar al navegador",
         continue: "Continuar al navegador",
@@ -71,7 +72,7 @@ const warning: DeepPartial<Translation["warning"]> = {
     },
     otherMeetingMuted:
         "Ara ets en una reunió aquí. S'han desactivat el micròfon, la càmera i la pantalla compartida a {world}.",
-    desktopAppOutdated: "Hi ha una nova versió de l'aplicació WorkAdventure disponible: {url}",
+    desktopAppOutdated: "Hi ha una nova versió de l'aplicació All For One's Meetings disponible: {url}",
 };
 
 export default warning;

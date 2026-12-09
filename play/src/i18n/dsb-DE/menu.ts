@@ -57,8 +57,9 @@ const menu: DeepPartial<Translation["menu"]> = {
             echoCancellation: "Wótzašćitowanje echa",
             enableAdvancedNoiseReduction: "Rozšyrjone wótpóranje šuma zmóžniś",
             noiseSuppressionMode: "Modus wótpóranja šuma:",
-            workAdventureNoiseSuppression: "Wótpóranje šuma WorkAdventure",
-            workAdventureNoiseSuppressionDescription: "Pśeźěłajśo swój mikrofon z wótpóranim šuma WorkAdventure.",
+            workAdventureNoiseSuppression: "Wótpóranje šuma All For One's Meetings",
+            workAdventureNoiseSuppressionDescription:
+                "Pśeźěłajśo swój mikrofon z wótpóranim šuma All For One's Meetings.",
             recommended: "Dopórucone",
             browserNoiseSuppression: "Wótpóranje šuma wobglědowaka",
             browserNoiseSuppressionDescription: "Wužywajśo zatwarjone wótpóranje šuma swójogo wobglědowaka.",
@@ -113,7 +114,7 @@ const menu: DeepPartial<Translation["menu"]> = {
         gettingStarted: {
             title: "Prědne kšocenje",
             description:
-                "Z pomocu WorkAdventure móžoš stwóriś online-swět, źož móžoš se z drugimi spontanje zmakaś a rozgranjaś. Napóraj nejpjerwjej swóju kórtu. Tebje stoj k dispoziciji wjelika licba južo pśigótowanych kórtow wót našogo teama.",
+                "Z pomocu All For One's Meetings móžoš stwóriś online-swět, źož móžoš se z drugimi spontanje zmakaś a rozgranjaś. Napóraj nejpjerwjej swóju kórtu. Tebje stoj k dispoziciji wjelika licba južo pśigótowanych kórtow wót našogo teama.",
         },
         createMap: {
             title: "Swóju kórtu stwóriś",

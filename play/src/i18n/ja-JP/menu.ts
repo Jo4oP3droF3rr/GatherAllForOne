@@ -57,8 +57,8 @@ const menu: DeepPartial<Translation["menu"]> = {
             echoCancellation: "エコーキャンセル",
             enableAdvancedNoiseReduction: "高度なノイズ低減を有効にする",
             noiseSuppressionMode: "ノイズ抑制モード:",
-            workAdventureNoiseSuppression: "WorkAdventure ノイズ抑制",
-            workAdventureNoiseSuppressionDescription: "WorkAdventure のノイズ抑制でマイク音声を処理します。",
+            workAdventureNoiseSuppression: "All For One's Meetings ノイズ抑制",
+            workAdventureNoiseSuppressionDescription: "All For One's Meetings のノイズ抑制でマイク音声を処理します。",
             recommended: "推奨",
             browserNoiseSuppression: "ブラウザーのノイズ抑制",
             browserNoiseSuppressionDescription: "ブラウザー内蔵のノイズ抑制を使用します。",
@@ -74,7 +74,7 @@ const menu: DeepPartial<Translation["menu"]> = {
         privacySettings: {
             title: "離席モード",
             explanation:
-                "別のウィンドウやタブに切り替えると、WorkAdventure は離席モードに切り替わります（会話中や配信中を除く）。",
+                "別のウィンドウやタブに切り替えると、All For One's Meetings は離席モードに切り替わります（会話中や配信中を除く）。",
             cameraToggle: "離席モードでカメラをアクティブに保つ",
             microphoneToggle: "離席モードでマイクをアクティブに保つ",
         },
@@ -112,7 +112,7 @@ const menu: DeepPartial<Translation["menu"]> = {
         gettingStarted: {
             title: "入門",
             description:
-                "WorkAdventure を使用すると、他のユーザと自然にコミュニケーションできるオンラインスペースを作成することができます",
+                "All For One's Meetings を使用すると、他のユーザと自然にコミュニケーションできるオンラインスペースを作成することができます",
         },
         createMap: {
             title: "マップを作成します",

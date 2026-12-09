@@ -34,7 +34,7 @@ const externalModule: DeepPartial<Translation["externalModule"]> = {
     discord: {
         integration: "التكامل",
         explainText:
-            "من خلال ربط حساب Discord الخاص بك هنا، ستتمكن من تلقي رسائلك مباشرة في دردشة Workadventure. بعد مزامنة الخادم، سنقوم بإنشاء الغرف التي يحتوي عليها، عليك فقط الانضمام إليها في واجهة دردشة Workadventure.",
+            "من خلال ربط حساب Discord الخاص بك هنا، ستتمكن من تلقي رسائلك مباشرة في دردشة All For One's Meetings. بعد مزامنة الخادم، سنقوم بإنشاء الغرف التي يحتوي عليها، عليك فقط الانضمام إليها في واجهة دردشة All For One's Meetings.",
         login: "اتصل بـ Discord",
         fetchingServer: "جلب خوادم Discord الخاصة بك... 👀",
         qrCodeTitle: "امسح رمز QR باستخدام تطبيق Discord لتسجيل الدخول.",
@@ -54,13 +54,13 @@ const externalModule: DeepPartial<Translation["externalModule"]> = {
         tokenPlaceholder: "رمز Discord الخاص بك",
         loginWithQrCode: "تسجيل الدخول باستخدام رمز QR",
         guilds: "خوادم Discord",
-        guildExplain: "حدد القنوات التي تريد إضافتها إلى واجهة دردشة Workadventure.\n",
+        guildExplain: "حدد القنوات التي تريد إضافتها إلى واجهة دردشة All For One's Meetings.\n",
     },
     outlook: {
         signIn: "تسجيل الدخول باستخدام Outlook",
         popupScopeToSync: "الاتصال بحساب Outlook الخاص بي",
         popupScopeToSyncExplainText:
-            "نحتاج إلى الاتصال بحساب Outlook الخاص بك لمزامنة تقويمك و/أو مهامك. سيمكنك ذلك من عرض اجتماعاتك ومهامك في WorkAdventure والانضمام إليها مباشرة من الخريطة.",
+            "نحتاج إلى الاتصال بحساب Outlook الخاص بك لمزامنة تقويمك و/أو مهامك. سيمكنك ذلك من عرض اجتماعاتك ومهامك في All For One's Meetings والانضمام إليها مباشرة من الخريطة.",
         popupScopeToSyncCalendar: "مزامنة التقويم الخاص بي",
         popupScopeToSyncTask: "مزامنة مهامي",
         popupCancel: "إلغاء",
@@ -80,7 +80,7 @@ const externalModule: DeepPartial<Translation["externalModule"]> = {
         signIn: "تسجيل الدخول باستخدام Google",
         popupScopeToSync: "الاتصال بحساب Google الخاص بي",
         popupScopeToSyncExplainText:
-            "نحتاج إلى الاتصال بحساب Google الخاص بك لمزامنة تقويمك و/أو مهامك. سيمكنك ذلك من عرض اجتماعاتك ومهامك في WorkAdventure والانضمام إليها مباشرة من الخريطة.",
+            "نحتاج إلى الاتصال بحساب Google الخاص بك لمزامنة تقويمك و/أو مهامك. سيمكنك ذلك من عرض اجتماعاتك ومهامك في All For One's Meetings والانضمام إليها مباشرة من الخريطة.",
         popupScopeToSyncCalendar: "مزامنة التقويم الخاص بي",
         popupScopeToSyncTask: "مزامنة مهامي",
         popupCancel: "إلغاء",
@@ -106,7 +106,7 @@ const externalModule: DeepPartial<Translation["externalModule"]> = {
     calendar: {
         title: "اجتماعاتك اليوم",
         joinMeeting: "انقر هنا للانضمام إلى الاجتماع",
-        joinMeetingInWorkAdventure: "انقر هنا للانضمام إلى الاجتماع في WorkAdventure",
+        joinMeetingInWorkAdventure: "انقر هنا للانضمام إلى الاجتماع في All For One's Meetings",
         allDay: "طوال اليوم",
         nextMeeting: "الاجتماع التالي",
         inProgress: "جارٍ الآن",

@@ -37,32 +37,32 @@ const warning: DeepPartial<Translation["warning"]> = {
     },
     browserNotSupported: {
         title: "😢 Wobhladowak so njepodpěruje",
-        message: "Waš wobhladowak ({browserName}) so wjace njepodpěruje wot WorkAdventure.",
+        message: "Waš wobhladowak ({browserName}) so wjace njepodpěruje wot All For One's Meetings.",
         description:
-            "Waš wobhladowak je přestarši, zo by WorkAdventure wuwjedł. Prošu aktualizujće jón na najnowšu wersiju, zo byšće pokročowali.",
+            "Waš wobhladowak je přestarši, zo by All For One's Meetings wuwjedł. Prošu aktualizujće jón na najnowšu wersiju, zo byšće pokročowali.",
         whatToDo: "Što móžeće činić?",
         option1: "{browserName} na najnowšu wersiju aktualizować",
-        option2: "WorkAdventure wopušćić a druhi wobhladowak wužiwać",
+        option2: "All For One's Meetings wopušćić a druhi wobhladowak wužiwać",
         updateBrowser: "Wobhladowak aktualizować",
         leave: "Wopušćić",
     },
     pwaInstall: {
-        title: "WorkAdventure instalować",
+        title: "All For One's Meetings instalować",
         description:
             "Instalujće app za lěpše dožiwjenje: spěšny přistup, start při startowanju a dožiwjenje kaž w app.",
-        descriptionIos: "Přidajće WorkAdventure na swój startowy wobraz za lěpše dožiwjenje a spěšny přistup.",
+        descriptionIos: "Přidajće All For One's Meetings na swój startowy wobraz za lěpše dožiwjenje a spěšny přistup.",
         feature1Title: "Spěšny přistup",
-        feature1Description: "Startujće WorkAdventure ze startoweho menija, Docka abo z desktopa.",
+        feature1Description: "Startujće All For One's Meetings ze startoweho menija, Docka abo z desktopa.",
         feature2Title: "Swójske wokno app",
         feature2Description:
-            "Dźeržće WorkAdventure wot browserowych rajtarkow dźělene a namakajće jo spěšnje w swojej nadawkowej lajsće.",
+            "Dźeržće All For One's Meetings wot browserowych rajtarkow dźělene a namakajće jo spěšnje w swojej nadawkowej lajsće.",
         feature3Title: "Z wašim kompjutorom startować",
-        feature3Description: "Startujće WorkAdventure, hdyž so waš grat startuje.",
+        feature3Description: "Startujće All For One's Meetings, hdyž so waš grat startuje.",
         iosStepsTitle: "Kak instalować",
         iosStep1: "Tłóč na tłóčatko „Dźělić“ (kwadrat ze šipku) deleka w Safari.",
         iosStep2: "Skuluj deleka a tłóč na „K startowemu wobrazowej přidać“.",
         iosStep3: "Tłóč na „Přidać“, zo by wobkrućił.",
-        install: "WorkAdventure-app instalować",
+        install: "All For One's Meetings-app instalować",
         installing: "Instaluje so…",
         skip: "W wobhladowaku pokročować",
         continue: "W wobhladowaku pokročować",
@@ -70,7 +70,7 @@ const warning: DeepPartial<Translation["warning"]> = {
     },
     otherMeetingMuted:
         "Sće nětko tu na zetkanju. Waš mikrofon, kamera a dźělenje wobrazowki su so w {world} wotšaltowali.",
-    desktopAppOutdated: "Nowa wersija aplikacije WorkAdventure je k dispoziciji: {url}",
+    desktopAppOutdated: "Nowa wersija aplikacije All For One's Meetings je k dispoziciji: {url}",
 };
 
 export default warning;

@@ -708,7 +708,7 @@ const chat: DeepPartial<Translation["chat"]> = {
         error: "Lỗi trong quá trình xác thực…",
         emojiListLabel: "Biểu tượng cảm xúc cần so sánh",
         compareTitle: "So sánh các biểu tượng cảm xúc",
-        waitForOtherDeviceHint: "Mở WorkAdventure ở nơi bạn đã đăng nhập. Yêu cầu đang chờ bạn ở đó.",
+        waitForOtherDeviceHint: "Mở All For One's Meetings ở nơi bạn đã đăng nhập. Yêu cầu đang chờ bạn ở đó.",
         youConfirmed: "Bạn đã xác nhận các biểu tượng cảm xúc khớp nhau.",
         verifiedTitle: "Đã xác minh thiết bị",
         verifiedHeading: "Xác minh hoàn tất",

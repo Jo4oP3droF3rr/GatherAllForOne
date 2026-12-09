@@ -36,32 +36,33 @@ const warning: DeepPartial<Translation["warning"]> = {
     },
     browserNotSupported: {
         title: "😢 Browser niet ondersteund",
-        message: "Uw browser ({browserName}) wordt niet meer ondersteund door WorkAdventure.",
+        message: "Uw browser ({browserName}) wordt niet meer ondersteund door All For One's Meetings.",
         description:
-            "Uw browser is te oud om WorkAdventure uit te voeren. Werk deze bij naar de nieuwste versie om door te gaan.",
+            "Uw browser is te oud om All For One's Meetings uit te voeren. Werk deze bij naar de nieuwste versie om door te gaan.",
         whatToDo: "Wat kunt u doen?",
         option1: "{browserName} bijwerken naar de nieuwste versie",
-        option2: "WorkAdventure verlaten en een andere browser gebruiken",
+        option2: "All For One's Meetings verlaten en een andere browser gebruiken",
         updateBrowser: "Browser bijwerken",
         leave: "Verlaten",
     },
     pwaInstall: {
-        title: "WorkAdventure installeren",
+        title: "All For One's Meetings installeren",
         description:
             "Installeer de app voor een betere ervaring: snelle toegang, starten bij het opstarten en een app-achtige ervaring.",
-        descriptionIos: "Voeg WorkAdventure toe aan je beginscherm voor een betere ervaring en snelle toegang.",
+        descriptionIos:
+            "Voeg All For One's Meetings toe aan je beginscherm voor een betere ervaring en snelle toegang.",
         feature1Title: "Snelle toegang",
-        feature1Description: "Start WorkAdventure vanuit je startmenu, Dock of vanaf je bureaublad.",
+        feature1Description: "Start All For One's Meetings vanuit je startmenu, Dock of vanaf je bureaublad.",
         feature2Title: "Eigen appvenster",
         feature2Description:
-            "Houd WorkAdventure gescheiden van je browsertabbladen en vind WorkAdventure in een oogopslag terug op je taakbalk.",
+            "Houd All For One's Meetings gescheiden van je browsertabbladen en vind All For One's Meetings in een oogopslag terug op je taakbalk.",
         feature3Title: "Start met je computer",
-        feature3Description: "Start WorkAdventure wanneer je apparaat opstart.",
+        feature3Description: "Start All For One's Meetings wanneer je apparaat opstart.",
         iosStepsTitle: "Hoe te installeren",
         iosStep1: "Tik op de deelknop (vierkant met pijl) onderaan in Safari.",
         iosStep2: 'Scroll naar beneden en tik op "Voeg toe aan startscherm".',
         iosStep3: 'Tik op "Toevoegen" om te bevestigen.',
-        install: "WorkAdventure-app installeren",
+        install: "All For One's Meetings-app installeren",
         installing: "Installeren…",
         skip: "Doorgaan in browser",
         continue: "Doorgaan in browser",
@@ -69,7 +70,7 @@ const warning: DeepPartial<Translation["warning"]> = {
     },
     otherMeetingMuted:
         "Je zit nu hier in een vergadering. Je microfoon, camera en schermdeling zijn uitgeschakeld in {world}.",
-    desktopAppOutdated: "Er is een nieuwe versie van de WorkAdventure-app beschikbaar: {url}",
+    desktopAppOutdated: "Er is een nieuwe versie van de All For One's Meetings-app beschikbaar: {url}",
 };
 
 export default warning;

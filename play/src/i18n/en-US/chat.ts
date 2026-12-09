@@ -709,7 +709,8 @@ const chat: BaseTranslation = {
         error: "Nothing was trusted. Try again, and if you did not start this, change your password.",
         emojiListLabel: "Emojis to compare",
         compareTitle: "Compare the emojis",
-        waitForOtherDeviceHint: "Open WorkAdventure where you are already signed in. The request is waiting there.",
+        waitForOtherDeviceHint:
+            "Open All For One's Meetings where you are already signed in. The request is waiting there.",
         youConfirmed: "You confirmed the emojis match.",
         verifiedTitle: "Device verified",
         verifiedHeading: "Verification complete",

@@ -57,8 +57,9 @@ const menu: DeepPartial<Translation["menu"]> = {
             echoCancellation: "Wotstronjenje echa",
             enableAdvancedNoiseReduction: "Rozšěrjene potłóčowanje šuma zmóžnić",
             noiseSuppressionMode: "Modus potłóčowanja šuma:",
-            workAdventureNoiseSuppression: "Potłóčowanje šuma WorkAdventure",
-            workAdventureNoiseSuppressionDescription: "Předźěłajće swój mikrofon z potłóčowanjom šuma WorkAdventure.",
+            workAdventureNoiseSuppression: "Potłóčowanje šuma All For One's Meetings",
+            workAdventureNoiseSuppressionDescription:
+                "Předźěłajće swój mikrofon z potłóčowanjom šuma All For One's Meetings.",
             recommended: "Doporučene",
             browserNoiseSuppression: "Potłóčowanje šuma wobhladowaka",
             browserNoiseSuppressionDescription: "Wužiwajće zatwarjene potłóčowanje šuma swojeho wobhladowaka.",

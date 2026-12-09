@@ -708,7 +708,8 @@ const chat: DeepPartial<Translation["chat"]> = {
         error: "เกิดข้อผิดพลาดระหว่างการตรวจสอบ…",
         emojiListLabel: "อีโมจิที่ต้องเปรียบเทียบ",
         compareTitle: "เปรียบเทียบอีโมจิ",
-        waitForOtherDeviceHint: "เปิด WorkAdventure ในอุปกรณ์ที่คุณลงชื่อเข้าใช้อยู่แล้ว คำขอกำลังรออยู่ที่นั่น",
+        waitForOtherDeviceHint:
+            "เปิด All For One's Meetings ในอุปกรณ์ที่คุณลงชื่อเข้าใช้อยู่แล้ว คำขอกำลังรออยู่ที่นั่น",
         youConfirmed: "คุณยืนยันแล้วว่าอีโมจิตรงกัน",
         verifiedTitle: "ยืนยันอุปกรณ์แล้ว",
         verifiedHeading: "การยืนยันเสร็จสมบูรณ์",

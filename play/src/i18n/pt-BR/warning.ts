@@ -35,32 +35,33 @@ const warning: BaseTranslation = {
     },
     browserNotSupported: {
         title: "😢 Navegador não suportado",
-        message: "Seu navegador ({browserName}) não é mais suportado pelo WorkAdventure.",
+        message: "Seu navegador ({browserName}) não é mais suportado pelo All For One's Meetings.",
         description:
-            "Seu navegador está muito antigo para executar WorkAdventure. Por favor, atualize-o para a versão mais recente para continuar.",
+            "Seu navegador está muito antigo para executar All For One's Meetings. Por favor, atualize-o para a versão mais recente para continuar.",
         whatToDo: "O que você pode fazer?",
         option1: "Atualizar {browserName} para a versão mais recente",
-        option2: "Sair do WorkAdventure e usar um navegador diferente",
+        option2: "Sair do All For One's Meetings e usar um navegador diferente",
         updateBrowser: "Atualizar navegador",
         leave: "Sair",
     },
     pwaInstall: {
-        title: "Instalar WorkAdventure",
+        title: "Instalar All For One's Meetings",
         description:
             "Instale o app para ter uma experiência melhor: acesso rápido, inicialização automática e uma experiência de app.",
-        descriptionIos: "Adicione o WorkAdventure à Tela de Início para ter uma experiência melhor e acesso rápido.",
+        descriptionIos:
+            "Adicione o All For One's Meetings à Tela de Início para ter uma experiência melhor e acesso rápido.",
         feature1Title: "Acesso rápido",
-        feature1Description: "Abra o WorkAdventure pelo menu Iniciar, Dock ou área de trabalho.",
+        feature1Description: "Abra o All For One's Meetings pelo menu Iniciar, Dock ou área de trabalho.",
         feature2Title: "Janela dedicada do app",
         feature2Description:
-            "Mantenha o WorkAdventure separado das abas do navegador e encontre o WorkAdventure rapidamente na barra de tarefas.",
+            "Mantenha o All For One's Meetings separado das abas do navegador e encontre o All For One's Meetings rapidamente na barra de tarefas.",
         feature3Title: "Iniciar com o computador",
-        feature3Description: "Abra o WorkAdventure quando o dispositivo iniciar.",
+        feature3Description: "Abra o All For One's Meetings quando o dispositivo iniciar.",
         iosStepsTitle: "Como instalar",
         iosStep1: "Toque no botão Compartilhar (quadrado com seta) na parte inferior do Safari.",
         iosStep2: 'Role para baixo e toque em "Adicionar à Tela Inicial".',
         iosStep3: 'Toque em "Adicionar" para confirmar.',
-        install: "Instalar o app WorkAdventure",
+        install: "Instalar o app All For One's Meetings",
         installing: "Instalando…",
         skip: "Continuar no navegador",
         continue: "Continuar no navegador",
@@ -68,7 +69,7 @@ const warning: BaseTranslation = {
     },
     otherMeetingMuted:
         "Agora você está em uma reunião aqui. Seu microfone, câmera e compartilhamento de tela foram desligados em {world}.",
-    desktopAppOutdated: "Uma nova versão do aplicativo WorkAdventure está disponível: {url}",
+    desktopAppOutdated: "Uma nova versão do aplicativo All For One's Meetings está disponível: {url}",
 };
 
 export default warning;

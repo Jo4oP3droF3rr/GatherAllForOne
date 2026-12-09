@@ -711,7 +711,7 @@ const chat: DeepPartial<Translation["chat"]> = {
         error: "Fout tijdens het verificatieproces...",
         emojiListLabel: "Te vergelijken emoji’s",
         compareTitle: "Vergelijk de emoji’s",
-        waitForOtherDeviceHint: "Open WorkAdventure waar je al bent ingelogd. Het verzoek wacht daar op je.",
+        waitForOtherDeviceHint: "Open All For One's Meetings waar je al bent ingelogd. Het verzoek wacht daar op je.",
         youConfirmed: "Je hebt bevestigd dat de emoji’s overeenkomen.",
         verifiedTitle: "Apparaat geverifieerd",
         verifiedHeading: "Verificatie voltooid",
