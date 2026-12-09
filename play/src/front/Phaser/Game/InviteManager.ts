@@ -33,7 +33,7 @@ export class InviteManager {
                 // Play a short sound to notify the user that a meeting request has arrived
                 const scene = gameManager.getCurrentGameScene();
                 if (scene) {
-                    scene.playMeetingInSound();
+                    scene.playCallIncomingSound();
                 }
             }),
         );
