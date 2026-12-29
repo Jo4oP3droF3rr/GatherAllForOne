@@ -886,7 +886,10 @@ export class GameMapFrontWrapper {
         const phaserLayer = this.findPhaserLayer(layer);
         if (phaserLayer) {
             if (tile === null) {
-                phaserLayer.putTileAt(-1, x, y);
+                const phaserTile = phaserLayer.putTileAt(-1, x, y);
+                if (phaserTile !== null) {
+                    phaserTile.properties = {};
+                }
             } else {
                 const tileIndex = this.gameMap.getIndexForTileType(tile);
                 if (tileIndex === undefined) {
@@ -902,6 +905,11 @@ export class GameMapFrontWrapper {
                 this.gameMap.putTileInFlatLayer(tileIndex, x, y, layer);
                 const phaserTile = phaserLayer.putTileAt(tileIndex, x, y);
                 if (phaserTile !== null) {
+                    // Phaser changes the index but keeps the properties of the previous tile. The collision grid reads
+                    // them: without this, pathfinding walks through a wall put by a script.
+                    phaserTile.properties = Object.fromEntries(
+                        this.gameMap.getTileProperty(tileIndex).map((property) => [property.name, property.value]),
+                    );
                     for (const property of this.gameMap.getTileProperty(tileIndex)) {
                         if (property.name === GameMapProperties.COLLIDES && property.value) {
                             phaserTile.setCollision(true);
