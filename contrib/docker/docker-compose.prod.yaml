@@ -132,11 +132,17 @@ services:
     labels:
       traefik.enable: "true"
 
+      # Compresses text files only: images and sounds already are, and the noise/video wasm models are cached for
+      # a year. The websocket has its own router, without this middleware.
+      traefik.http.middlewares.compress-text.compress.includedcontenttypes: "text/html,text/css,text/plain,text/javascript,application/javascript,application/json,application/manifest+json,image/svg+xml"
+
+      traefik.http.routers.play.middlewares: "compress-text@docker"
       traefik.http.routers.play.rule: "Host(`${DOMAIN}`) && PathPrefix(`/`)"
       traefik.http.routers.play.entryPoints: "web"
       traefik.http.routers.play.service: play
       traefik.http.services.play.loadbalancer.server.port: "3000"
 
+      traefik.http.routers.play-ssl.middlewares: "compress-text@docker"
       traefik.http.routers.play-ssl.rule: "Host(`${DOMAIN}`) && PathPrefix(`/`)"
       traefik.http.routers.play-ssl.entryPoints: "websecure"
       traefik.http.routers.play-ssl.tls: "true"
@@ -261,11 +267,11 @@ services:
     labels:
       traefik.enable: "true"
       traefik.http.middlewares.strip-maps-prefix.stripprefix.prefixes: "/maps"
-      traefik.http.routers.maps.middlewares: "strip-maps-prefix@docker"
+      traefik.http.routers.maps.middlewares: "strip-maps-prefix@docker,compress-text@docker"
       traefik.http.routers.maps.rule: "Host(`${DOMAIN}`) && PathPrefix(`/maps`)"
       traefik.http.routers.maps.entryPoints: "web"
       traefik.http.services.maps.loadbalancer.server.port: "80"
-      traefik.http.routers.maps-ssl.middlewares: "strip-maps-prefix@docker"
+      traefik.http.routers.maps-ssl.middlewares: "strip-maps-prefix@docker,compress-text@docker"
       traefik.http.routers.maps-ssl.rule: "Host(`${DOMAIN}`) && PathPrefix(`/maps`)"
       traefik.http.routers.maps-ssl.entryPoints: "websecure"
       traefik.http.routers.maps-ssl.service: "maps"
@@ -308,11 +314,11 @@ services:
     labels:
       traefik.enable: "true"
       traefik.http.middlewares.strip-map-storage-prefix.stripprefix.prefixes: "/map-storage"
-      traefik.http.routers.map-storage.middlewares: "strip-map-storage-prefix@docker"
+      traefik.http.routers.map-storage.middlewares: "strip-map-storage-prefix@docker,compress-text@docker"
       traefik.http.routers.map-storage.rule: "Host(`${DOMAIN}`) && PathPrefix(`/map-storage`)"
       traefik.http.routers.map-storage.entryPoints: "web"
       traefik.http.services.map-storage.loadbalancer.server.port: "3000"
-      traefik.http.routers.map-storage-ssl.middlewares: "strip-map-storage-prefix@docker"
+      traefik.http.routers.map-storage-ssl.middlewares: "strip-map-storage-prefix@docker,compress-text@docker"
       traefik.http.routers.map-storage-ssl.rule: "Host(`${DOMAIN}`) && PathPrefix(`/map-storage`)"
       traefik.http.routers.map-storage-ssl.entryPoints: "websecure"
       traefik.http.routers.map-storage-ssl.service: "map-storage"
