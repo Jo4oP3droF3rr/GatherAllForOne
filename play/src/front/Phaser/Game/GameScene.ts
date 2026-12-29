@@ -1154,6 +1154,8 @@ export class GameScene extends DirtyScene {
                 await this.loadNextGameFromExitUrl(targetRoom.key);
             }
             this.cleanupClosingScene();
+            // They left through an exit: coming back is a new visit, not a return to the doorstep.
+            localUserStore.clearLastPosition(this.roomUrl);
 
             this.scene.stop();
             this.scene.start(targetRoom.key);
@@ -2140,9 +2142,15 @@ export class GameScene extends DirtyScene {
                     this.initPosition,
                     urlManager.getStartPositionNameFromUrl(),
                     (position) => this.isPositionAllowedForCurrentUser(position),
+                    localUserStore.getLastPosition(this.roomUrl),
                 );
 
                 this.createCurrentPlayer(startPosition);
+
+                // Moves are stored as they are shared (see doPushPlayerPosition), at most every POSITION_DELAY ms. This
+                // stores the exact position when the page is closed while walking, or after a teleport.
+                window.addEventListener("pagehide", this.saveLastPosition);
+                this.unsubscribers.push(() => window.removeEventListener("pagehide", this.saveLastPosition));
 
                 this.activatablesManager = new ActivatablesManager(this.CurrentPlayer);
                 this.cameraManager.startFollowPlayer(this.CurrentPlayer, 0);
@@ -4405,7 +4413,12 @@ ${escapedMessage}
         // Otherwise, do nothing.
     }
 
+    private readonly saveLastPosition = (): void => {
+        localUserStore.setLastPosition(this.roomUrl, this.CurrentPlayer);
+    };
+
     private doPushPlayerPosition(event: HasPlayerMovedInterface): void {
+        this.saveLastPosition();
         this.lastMoveEventSent = event;
         this.lastSentTick = this.currentTick;
 
