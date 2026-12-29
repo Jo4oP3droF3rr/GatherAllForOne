@@ -4,6 +4,8 @@ import type { ITiledMap, ITiledMapLayer } from "@workadventure/tiled-map-type-gu
 
 import type { PositionInterface } from "../../Connection/ConnexionModels";
 import { localUserStore } from "../../Connection/LocalUserStore";
+import { PathTileType } from "../../Utils/PathfindingManager";
+import { CHARACTER_BODY_OFFSET_Y } from "../Entity/Character";
 import type { GameMapFrontWrapper } from "./GameMap/GameMapFrontWrapper";
 
 const DEFAULT_START_NAME = "start";
@@ -21,6 +23,7 @@ export function computeStartPosition(
     initPosition: PositionInterface | undefined,
     startPositionName: string | undefined,
     isPositionAllowed: (position: PositionInterface) => boolean,
+    lastPosition?: PositionInterface,
 ): PositionInterface {
     // From the most to the least specific. Most of them draw a random position, hence the functions.
     const candidates: (() => PositionInterface | undefined)[] = [];
@@ -38,6 +41,10 @@ export function computeStartPosition(
             // a tile
             () => getStartPositionFromTile(gameMapFrontWrapper, mapFile, startPositionName),
         );
+    }
+    // Where the user was when they left. A start position named in the URL is an explicit request: it goes first.
+    if (lastPosition !== undefined && isStandable(gameMapFrontWrapper, lastPosition)) {
+        candidates.push(() => lastPosition);
     }
     candidates.push(
         () => getStartPositionFromPersonalArea(gameMapFrontWrapper),
@@ -76,6 +83,17 @@ export function computeStartPosition(
         x: (mapFile.width ?? 0) * 16,
         y: (mapFile.height ?? 0) * 16,
     };
+}
+
+/**
+ * The map may have changed since the position was stored: it must still be inside the map, and neither in a wall nor on
+ * an exit (the user would leave the room at once).
+ */
+function isStandable(gameMapFrontWrapper: GameMapFrontWrapper, position: PositionInterface): boolean {
+    // The feet, which are what collides with the map, not the center of the picture.
+    const { x, y } = gameMapFrontWrapper.getTileIndexAt(position.x, position.y + CHARACTER_BODY_OFFSET_Y);
+    const tile = gameMapFrontWrapper.getCollisionGrid({ emitMapChangedEvent: false })[y]?.[x];
+    return tile !== undefined && tile !== PathTileType.Collider && tile !== PathTileType.Exit;
 }
 
 function getStartPositionFromPersonalArea(gameMapFrontWrapper: GameMapFrontWrapper): PositionInterface | undefined {

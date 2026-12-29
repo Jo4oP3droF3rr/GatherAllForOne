@@ -25,6 +25,7 @@ const decreaseAudioPlayerVolumeWhileTalking = "decreaseAudioPlayerVolumeWhileTal
 const disableAnimations = "disableAnimations";
 const displayVideoQualityStats = "displayVideoQualityStats";
 const lastRoomUrl = "lastRoomUrl";
+const lastPositionKey = "lastPosition";
 const authToken = "authToken";
 const notification = "notificationPermission";
 const allowPictureInPicture = "allowPictureInPicture";
@@ -374,6 +375,40 @@ class LocalUserStore {
                 });
             });
         });
+    }
+
+    /**
+     * Remembers where the current user stands in a room, so that they reappear there on their next visit.
+     * One entry per user: several people may log in on the same browser.
+     */
+    setLastPosition(roomUrl: string, position: { x: number; y: number }): void {
+        try {
+            localStorage.setItem(this.getLastPositionKey(roomUrl), JSON.stringify({ x: position.x, y: position.y }));
+        } catch (e) {
+            // Called while walking: a full storage must not break the movement.
+            console.warn("Could not store the last position", e);
+        }
+    }
+
+    getLastPosition(roomUrl: string): { x: number; y: number } | undefined {
+        try {
+            const raw = localStorage.getItem(this.getLastPositionKey(roomUrl));
+            if (!raw) {
+                return undefined;
+            }
+            const parsed = z.object({ x: z.number().finite(), y: z.number().finite() }).safeParse(JSON.parse(raw));
+            return parsed.success ? parsed.data : undefined;
+        } catch {
+            return undefined;
+        }
+    }
+
+    clearLastPosition(roomUrl: string): void {
+        localStorage.removeItem(this.getLastPositionKey(roomUrl));
+    }
+
+    private getLastPositionKey(roomUrl: string): string {
+        return `${lastPositionKey}_${this.getLocalUser()?.uuid ?? ""}_${roomUrl}`;
     }
 
     setAuthToken(value: string | null) {
